@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ScentScore — Compose Perfume Like a Symphony | Free Fragrance Formula Studio</title>
+<meta name="description" content="ScentScore is a free bilingual English/Arabic perfume composing studio: 72 fragrance notes, top-heart-base pyramid builder, harmony, longevity and sillage analysis, batch costing, pricing, maceration planner and label designer. 100% in your browser.">
+<meta name="keywords" content="perfume formula calculator, fragrance composer, perfume notes pyramid, DIY perfume, عطر, تركيب عطور, هرم عطري, صانع عطور">
+<meta name="author" content="Mohamad Z">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://2mzya.github.io/ScentScore/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ScentScore — Compose Perfume Like a Symphony">
+<meta property="og:description" content="72 notes, a living scent pyramid, harmony analysis, costing, pricing, maceration and label design — free, bilingual EN/AR, 100% local.">
+<meta property="og:url" content="https://2mzya.github.io/ScentScore/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171126">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='35' y='8' width='30' height='18' rx='4' fill='%23c9a45c'/%3E%3Crect x='22' y='30' width='56' height='62' rx='12' fill='%23171126'/%3E%3Ctext x='50' y='74' font-size='42' text-anchor='middle' fill='%23c9a45c' font-family='serif'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"ScentScore","url":"https://2mzya.github.io/ScentScore/","applicationCategory":"DesignApplication","operatingSystem":"Any","inLanguage":["en","ar"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Mohamad Z"},"description":"Bilingual perfume composing studio with note library, scent pyramid builder, harmony analysis, costing, pricing, maceration planner and label designer."}
+</script>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="#top" aria-label="ScentScore home"><span class="brand-bottle">S</span><span>Scent<em>Score</em></span></a>
+<nav class="nav" aria-label="Main">
+<a href="#studio" data-i18n="navStudio">Studio</a>
+<a href="#analysis" data-i18n="navAnalysis">Analysis</a>
+<a href="#business" data-i18n="navBusiness">Cost &amp; Price</a>
+<a href="#label" data-i18n="navLabel">Label</a>
+<a href="#guide" data-i18n="navGuide">Guide</a>
+<a href="#faq" data-i18n="navFaq">FAQ</a>
+</nav>
+<div class="top-actions">
+<button id="langBtn" class="btn ghost" type="button">العربية</button>
+<button id="saveTopBtn" class="btn gold" type="button" data-i18n="saveFormula">Save formula</button>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="hero-copy">
+<p class="eyebrow" data-i18n="eyebrow">THE PERFUME COMPOSING STUDIO</p>
+<h1 data-i18n="heroTitle">Compose perfume like a symphony.</h1>
+<p class="lede" data-i18n="heroLede">Every fragrance is music you wear. Choose your notes, arrange them across the top, heart and base, and ScentScore scores the harmony, predicts longevity and sillage, costs the batch, plans the maceration and designs the label — in English and Arabic, entirely in your browser.</p>
+<div class="hero-cta">
+<a class="btn gold big" href="#studio" data-i18n="startComposing">Start composing</a>
+<button id="randomHeroBtn" class="btn outline big" type="button" data-i18n="surpriseMe">Surprise me</button>
+</div>
+<div class="hero-stats">
+<div><strong id="statNotes">72</strong><span data-i18n="statNotes">fragrance notes</span></div>
+<div><strong>3</strong><span data-i18n="statLayers">pyramid layers</span></div>
+<div><strong>8</strong><span data-i18n="statPresets">master presets</span></div>
+<div><strong>100%</strong><span data-i18n="statLocal">local &amp; private</span></div>
+</div>
+</div>
+<div class="hero-visual" aria-hidden="true">
+<div class="staff-lines"></div>
+<div class="bottle">
+<div class="bottle-cap"></div>
+<div class="bottle-neck"></div>
+<div class="bottle-body">
+<div class="bottle-label"><span id="heroLabelName">Nocturne No. 9</span><small id="heroLabelSub">EAU DE PARFUM</small><i>✦</i></div>
+</div>
+</div>
+<span class="float-note n1">♪</span><span class="float-note n2">♫</span><span class="float-note n3">♩</span><span class="float-note n4">♬</span>
+<div class="hero-card hc1"><b data-i18n="heroCard1T">Harmony score</b><span id="heroHarmony">—</span></div>
+<div class="hero-card hc2"><b data-i18n="heroCard2T">Longevity</b><span id="heroLongevity">—</span></div>
+</div>
+</section>
+
+<div class="ad-slot" data-i18n="adSlot">Advertisement space — your sponsor here</div>
+
+<section id="studio" class="section">
+<div class="section-head">
+<p class="eyebrow" data-i18n="studioEyebrow">THE STUDIO</p>
+<h2 data-i18n="studioTitle">Your composition desk</h2>
+<p data-i18n="studioLede">Name the piece, set its strength and batch size, then add notes from the library into the pyramid. Drag the sliders to conduct the balance.</p>
+</div>
+
+<div class="panel meta-panel">
+<label><span data-i18n="perfumeName">Perfume name</span><input id="perfumeName" type="text" maxlength="48" value="Nocturne No. 9"></label>
+<label><span data-i18n="subtitle">Subtitle</span><input id="perfumeSub" type="text" maxlength="48" value="Oud · Rose · Amber"></label>
+<label><span data-i18n="concentration">Concentration</span>
+<select id="concentration">
+<option value="3">Eau Fraîche · 3%</option>
+<option value="5">Eau de Cologne · 5%</option>
+<option value="10">Eau de Toilette · 10%</option>
+<option value="18" selected>Eau de Parfum · 18%</option>
+<option value="25">Parfum / Extrait · 25%</option>
+<option value="35">Attar Oil · 35%</option>
+</select></label>
+<label><span data-i18n="batchSize">Batch size (ml)</span><input id="batchMl" type="number" min="5" max="100000" step="5" value="100"></label>
+<label><span data-i18n="bottleSize">Bottle size (ml)</span><input id="bottleMl" type="number" min="2" max="1000" step="1" value="50"></label>
+<label><span data-i18n="mood">Mood inspiration</span>
+<select id="mood">
+<option value="any" data-i18n="moodAny">Any mood</option>
+<option value="romantic" data-i18n="moodRomantic">Romantic</option>
+<option value="fresh" data-i18n="moodFresh">Fresh &amp; clean</option>
+<option value="dark" data-i18n="moodDark">Dark &amp; mysterious</option>
+<option value="royal" data-i18n="moodRoyal">Royal &amp; luxurious</option>
+<option value="cozy" data-i18n="moodCozy">Warm &amp; cozy</option>
+<option value="wild" data-i18n="moodWild">Wild &amp; green</option>
+</select></label>
+<div class="meta-actions">
+<button id="randomBtn" class="btn gold" type="button" data-i18n="inspireMe">✦ Inspire me</button>
+<button id="clearBtn" class="btn ghost" type="button" data-i18n="clear">Clear</button>
+</div>
+</div>
+
+<div class="presets panel">
+<h3 data-i18n="presetsTitle">Master presets — start from a classic structure</h3>
+<div id="presetGrid" class="preset-grid"></div>
+</div>
+
+<div class="studio-grid">
+<aside class="panel library">
+<h3 data-i18n="libraryTitle">Note library</h3>
+<input id="noteSearch" type="search" data-i18n-ph="searchNotes" placeholder="Search notes…">
+<div class="filter-row">
+<select id="familyFilter" aria-label="Family"></select>
+<select id="layerFilter" aria-label="Layer">
+<option value="all" data-i18n="allLayers">All layers</option>
+<option value="top" data-i18n="topNotes">Top</option>
+<option value="heart" data-i18n="heartNotes">Heart</option>
+<option value="base" data-i18n="baseNotes">Base</option>
+</select>
+</div>
+<p class="hint" data-i18n="libraryHint">Tap a note to add it to its natural layer. You can move it later.</p>
+<div id="noteGrid" class="note-grid"></div>
+</aside>
+
+<div class="pyramid-wrap">
+<div class="pyramid" id="pyramid">
+<section class="layer layer-top panel">
+<header><h3>♪ <span data-i18n="topNotes">Top notes</span></h3><span class="layer-share" id="shareTop">0%</span></header>
+<p class="layer-desc" data-i18n="topDesc">The opening sparkle — first 15 minutes.</p>
+<div id="listTop" class="formula-list"></div>
+</section>
+<section class="layer layer-heart panel">
+<header><h3>♫ <span data-i18n="heartNotes">Heart notes</span></h3><span class="layer-share" id="shareHeart">0%</span></header>
+<p class="layer-desc" data-i18n="heartDesc">The soul of the piece — hours 1 to 4.</p>
+<div id="listHeart" class="formula-list"></div>
+</section>
+<section class="layer layer-base panel">
+<header><h3>♬ <span data-i18n="baseNotes">Base notes</span></h3><span class="layer-share" id="shareBase">0%</span></header>
+<p class="layer-desc" data-i18n="baseDesc">The lasting foundation — 4 hours and beyond.</p>
+<div id="listBase" class="formula-list"></div>
+</section>
+</div>
+<div class="panel balance-panel">
+<h3 data-i18n="balanceTitle">Pyramid balance</h3>
+<div class="balance-bar" aria-hidden="true"><span id="barTop"></span><span id="barHeart"></span><span id="barBase"></span></div>
+<p id="balanceVerdict" class="verdict"></p>
+<div class="formula-actions">
+<button id="normalizeBtn" class="btn ghost" type="button" data-i18n="normalize">Normalize to 100%</button>
+<button id="copyFormulaBtn" class="btn ghost" type="button" data-i18n="copyFormula">Copy formula</button>
+<button id="printBtn" class="btn ghost" type="button" data-i18n="printRecipe">Print recipe card</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="analysis" class="section">
+<div class="section-head">
+<p class="eyebrow" data-i18n="analysisEyebrow">THE SCORE</p>
+<h2 data-i18n="analysisTitle">How your symphony will perform</h2>
+<p data-i18n="analysisLede">A transparent model reads your formula's families, intensities and volatilities to estimate character, wear and season. Estimates guide iteration — your nose is the final judge.</p>
+</div>
+<div class="analysis-grid">
+<div class="panel score-panel">
+<div class="score-ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"></circle><circle cx="60" cy="60" r="52" class="ring-fg" id="harmonyRing"></circle></svg><div class="score-num"><strong id="harmonyScore">—</strong><span data-i18n="harmony">Harmony</span></div></div>
+<p id="harmonyVerdict" class="verdict center"></p>
+<div class="mini-stats">
+<div><span data-i18n="longevity">Longevity</span><strong id="longevityOut">—</strong></div>
+<div><span data-i18n="sillage">Sillage</span><strong id="sillageOut">—</strong></div>
+<div><span data-i18n="season">Best season</span><strong id="seasonOut">—</strong></div>
+<div><span data-i18n="timeOfDay">Best time</span><strong id="timeOut">—</strong></div>
+</div>
+</div>
+<div class="panel">
+<h3 data-i18n="characterTitle">Character profile</h3>
+<div id="characterBars"></div>
+<p id="characterText" class="character-text"></p>
+</div>
+<div class="panel">
+<h3 data-i18n="evapTitle">Evaporation timeline</h3>
+<canvas id="evapCanvas" width="640" height="300" aria-label="Evaporation chart"></canvas>
+<div class="legend"><span><i class="dot top"></i><span data-i18n="topNotes">Top</span></span><span><i class="dot heart"></i><span data-i18n="heartNotes">Heart</span></span><span><i class="dot base"></i><span data-i18n="baseNotes">Base</span></span></div>
+<p class="hint" data-i18n="evapHint">Estimated presence of each layer across 12 hours of wear.</p>
+</div>
+<div class="panel">
+<h3 data-i18n="familyTitle">Family composition</h3>
+<div id="familyBars"></div>
+<h3 class="subhead" data-i18n="warningsTitle">Composer's notes</h3>
+<ul id="warningsList" class="warnings"></ul>
+</div>
+</div>
+</section>
+
+<section id="business" class="section">
+<div class="section-head">
+<p class="eyebrow" data-i18n="businessEyebrow">THE BUSINESS</p>
+<h2 data-i18n="businessTitle">Cost it. Price it. Sell it.</h2>
+<p data-i18n="businessLede">Ingredient costs flow from your formula. Add packaging and labour, choose a margin, and see retail, wholesale and profit per bottle instantly.</p>
+</div>
+<div class="business-grid">
+<div class="panel">
+<h3 data-i18n="costInputs">Cost inputs (per bottle)</h3>
+<label class="field"><span data-i18n="bottleCost">Bottle &amp; sprayer ($)</span><input id="bottleCost" type="number" min="0" step="0.1" value="2.40"></label>
+<label class="field"><span data-i18n="boxCost">Box &amp; label ($)</span><input id="boxCost" type="number" min="0" step="0.1" value="1.10"></label>
+<label class="field"><span data-i18n="laborCost">Labour &amp; overhead ($)</span><input id="laborCost" type="number" min="0" step="0.1" value="1.50"></label>
+<label class="field"><span data-i18n="margin">Target margin (%)</span><input id="margin" type="number" min="0" max="95" step="1" value="65"></label>
+<label class="field"><span data-i18n="wholesaleDisc">Wholesale discount (%)</span><input id="wholesaleDisc" type="number" min="0" max="90" step="1" value="40"></label>
+</div>
+<div class="panel">
+<h3 data-i18n="costResults">Your numbers</h3>
+<table class="cost-table"><tbody id="costTable"></tbody></table>
+</div>
+<div class="panel">
+<h3 data-i18n="batchSheet">Batch sheet</h3>
+<p class="hint" data-i18n="batchHint">Exact millilitres of every note for your batch, plus alcohol/carrier.</p>
+<table class="cost-table"><tbody id="batchTable"></tbody></table>
+</div>
+<div class="panel">
+<h3 data-i18n="macerationTitle">Maceration planner</h3>
+<label class="field"><span data-i18n="startDate">Mixing date</span><input id="startDate" type="date"></label>
+<div id="macerationOut"></div>
+<h3 class="subhead" data-i18n="safetyTitle">Safety checklist</h3>
+<ul class="checklist" id="safetyList"></ul>
+<p class="hint" data-i18n="safetyHint">General guidance only — always verify IFRA limits and local regulations for your materials before selling.</p>
+</div>
+</div>
+</section>
+
+<section id="label" class="section">
+<div class="section-head">
+<p class="eyebrow" data-i18n="labelEyebrow">THE LABEL</p>
+<h2 data-i18n="labelTitle">Design the bottle's face</h2>
+<p data-i18n="labelLede">Pick a theme and typography mood. Download a print-ready SVG label with your name, concentration and volume.</p>
+</div>
+<div class="label-grid">
+<div class="panel">
+<label class="field"><span data-i18n="labelTheme">Theme</span>
+<select id="labelTheme">
+<option value="noir">Noir &amp; Gold</option>
+<option value="ivory">Ivory Minimal</option>
+<option value="emerald">Emerald Royal</option>
+<option value="rose">Rose Blush</option>
+<option value="azure">Azure Marine</option>
+<option value="sand">Desert Sand</option>
+</select></label>
+<label class="field"><span data-i18n="labelBrand">House / brand line</span><input id="labelBrand" type="text" maxlength="40" value="MAISON MOHAMAD Z"></label>
+<label class="field"><span data-i18n="labelCity">City line</span><input id="labelCity" type="text" maxlength="40" value="MUSCAT · PARIS · DUBAI"></label>
+<div class="formula-actions">
+<button id="downloadLabelBtn" class="btn gold" type="button" data-i18n="downloadLabel">Download SVG label</button>
+<button id="downloadPngBtn" class="btn ghost" type="button" data-i18n="downloadPng">Download PNG</button>
+</div>
+</div>
+<div class="panel label-stage"><div id="labelPreview"></div></div>
+<div class="panel">
+<h3 data-i18n="savedTitle">Saved compositions</h3>
+<p class="hint" data-i18n="savedHint">Stored only in this browser. Export JSON to back up or share.</p>
+<div id="savedList" class="saved-list"></div>
+<div class="formula-actions">
+<button id="exportBtn" class="btn ghost" type="button" data-i18n="exportJson">Export JSON</button>
+<label class="btn ghost file-btn"><span data-i18n="importJson">Import JSON</span><input id="importFile" type="file" accept="application/json" hidden></label>
+</div>
+</div>
+</div>
+</section>
+
+<div class="ad-slot" data-i18n="adSlot">Advertisement space — your sponsor here</div>
+
+<section id="guide" class="section">
+<div class="section-head">
+<p class="eyebrow" data-i18n="guideEyebrow">THE CONSERVATORY</p>
+<h2 data-i18n="guideTitle">Learn the craft</h2>
+</div>
+<div class="guide-grid" id="guideGrid"></div>
+</section>
+
+<section id="faq" class="section">
+<div class="section-head">
+<p class="eyebrow">FAQ</p>
+<h2 data-i18n="faqTitle">Questions, answered</h2>
+</div>
+<div id="faqList" class="faq-list"></div>
+</section>
+
+<section class="section maker">
+<div class="panel maker-panel">
+<p class="eyebrow" data-i18n="makerEyebrow">THE MAKER</p>
+<h2>Mohamad Z</h2>
+<p data-i18n="makerText">Data science, artificial intelligence and entrepreneurship — ScentScore is where analytical thinking meets the oldest luxury craft. Built by Mohamad Z, Founder &amp; CEO of Son LLC, as part of a daily series of original web products.</p>
+</div>
+</section>
+</main>
+
+<footer class="footer">
+<div class="footer-brand">Scent<em>Score</em></div>
+<p data-i18n="footerText">Compose perfume like a symphony — free, bilingual, and private by design.</p>
+<p class="byline">BY MOHAMAD Z</p>
+<p class="version">v2026.12.01 · <span data-i18n="footerRights">All rights reserved</span></p>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
